@@ -3,109 +3,151 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontakt – Hey Contact Heroes | Jetzt anfragen</title>
-  <meta name="description" content="Kontaktieren Sie Hey Contact Heroes für eine unverbindliche Beratung. Call Center Hamburg – Remote Customer Service Lösungen.">
+  <title>Kontakt | Hey Contact Heroes</title>
   <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-<nav class="navbar"><div class="container"><a href="index.html" class="logo"><div class="logo-icon">Hey</div><div class="logo-text">contact<span>heroes</span></div></a><ul class="nav-links" id="navLinks"><li><a href="index.html">Startseite</a></li><li><a href="leistungen.html">Leistungen</a></li><li><a href="branchenloesungen.html">Branchenlösungen</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="warum-hch.html">Warum HCH</a></li><li><a href="referenzen.html">Referenzen</a></li><li><a href="karriere.html">Karriere</a></li><li><a href="technologie-ki.html">Technologie & KI</a></li><li><a href="insights.html">Insights</a></li></ul><div class="nav-cta"><a href="kontakt.html" class="btn btn-teal">Kontakt →</a></div><button class="mobile-toggle" id="mobileToggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
 
-<section class="page-hero">
-  <div class="container">
-    <span class="section-label" style="background:rgba(255,255,255,0.15);color:white;">Kontakt</span>
-    <h1>Lassen Sie uns <span class="italic-accent">sprechen</span></h1>
-    <p>Unverbindlich und kostenlos – wir beraten Sie gerne zu Ihren Möglichkeiten.</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="grid-2" style="gap:64px;align-items:start;">
-      <!-- Contact Form -->
-      <div class="fade-up">
-        <h2 style="margin-bottom:8px;">Jetzt <span class="italic-accent">anfragen</span></h2>
-        <p style="margin-bottom:32px;">Füllen Sie das Formular aus und wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
-        <form id="contactForm" onsubmit="handleSubmit(event)">
-          <div class="grid-2" style="gap:16px;">
-            <div class="form-group">
-              <label for="firstName">Vorname *</label>
-              <input type="text" id="firstName" name="firstName" required placeholder="Ihr Vorname">
-            </div>
-            <div class="form-group">
-              <label for="lastName">Nachname *</label>
-              <input type="text" id="lastName" name="lastName" required placeholder="Ihr Nachname">
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="email">E-Mail *</label>
-            <input type="email" id="email" name="email" required placeholder="ihre@email.de">
-          </div>
-          <div class="form-group">
-            <label for="company">Unternehmen</label>
-            <input type="text" id="company" name="company" placeholder="Ihr Unternehmen">
-          </div>
-          <div class="form-group">
-            <label for="service">Gewünschter Service</label>
-            <select id="service" name="service">
-              <option value="">Bitte wählen</option>
-              <option value="inbound">Inbound Services</option>
-              <option value="outbound">Outbound Services</option>
-              <option value="backoffice">Back Office</option>
-              <option value="ki">KI-Lösungen</option>
-              <option value="sonstiges">Sonstiges</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="message">Nachricht</label>
-            <textarea id="message" name="message" placeholder="Erzählen Sie uns von Ihrem Projekt..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:16px;font-size:1rem;">Unverbindlich anfragen →</button>
-          <p style="font-size:0.75rem;color:var(--gray-400);margin-top:12px;text-align:center;">Ihre Daten werden vertraulich behandelt. <a href="#" style="color:var(--teal);">Datenschutzerklärung</a></p>
-        </form>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-container">
+        <a href="index.html" class="logo">
+          <img src="https://i.ibb.co/HDvt1tDh/HCH-FINAL-Logo-WEB-2-3.png" alt="Hey Contact Heroes Logo">
+        </a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="leistungen.html">Leistungen</a></li>
+            <li><a href="branchenloesungen.html">Branchenlösungen</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="warum-hch.html">Warum HCH</a></li>
+            <li><a href="referenzen.html">Referenzen</a></li>
+            <li><a href="karriere.html">Karriere</a></li>
+            <li><a href="technologie-ki.html">Technologie & KI</a></li>
+            <li><a href="insights.html">Insights</a></li>
+          </ul>
+        </nav>
+        <a href="kontakt.html" class="btn-contact" style="background: var(--color-orange);">Kontakt &rarr;</a>
       </div>
+    </div>
+  </header>
 
-      <!-- Contact Info -->
-      <div class="fade-up">
-        <div class="card" style="margin-bottom:24px;border-left:4px solid var(--teal);">
-          <h3>📞 Telefon</h3>
-          <p style="margin-top:8px;"><a href="tel:+494012345678" style="color:var(--teal);text-decoration:none;font-weight:600;font-size:1.1rem;">+49 40 123 456 78</a></p>
-          <p style="font-size:0.85rem;">Mo–Fr, 08:00–18:00 Uhr</p>
-        </div>
-        <div class="card" style="margin-bottom:24px;border-left:4px solid var(--purple);">
-          <h3>✉️ E-Mail</h3>
-          <p style="margin-top:8px;"><a href="mailto:info@hey-contact-heroes.de" style="color:var(--purple);text-decoration:none;font-weight:600;font-size:1.1rem;">info@hey-contact-heroes.de</a></p>
-          <p style="font-size:0.85rem;">Antwort innerhalb von 24 Stunden</p>
-        </div>
-        <div class="card" style="margin-bottom:24px;border-left:4px solid var(--orange);">
-          <h3>📍 Adresse</h3>
-          <p style="margin-top:8px;font-weight:600;">Hey Contact Heroes GmbH</p>
-          <p style="font-size:0.9rem;">Musterstraße 42<br>20095 Hamburg<br>Deutschland</p>
-        </div>
+  <!-- Page Hero -->
+  <section class="page-hero" style="background-color: var(--color-purple);">
+    <div class="hero-bg-shapes">
+      <div class="hero-shape-orange" style="right: 50%; top: -50%;"></div>
+    </div>
+    <div class="container" style="position: relative; z-index: 10;">
+      <h1 class="page-title">Bereit für den nächsten Schritt?</h1>
+      <p class="page-subtitle">Lassen Sie uns gemeinsam besprechen, wie wir Ihren Kundenservice optimieren können.</p>
+    </div>
+  </section>
 
-        <!-- Trust Signals -->
-        <div class="card" style="background:var(--gray-50);text-align:center;">
-          <h4 style="margin-bottom:20px;">Vertrauen Sie uns</h4>
-          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;">
-            <div>
-              <strong style="font-size:1.5rem;color:var(--teal);display:block;">1.000+</strong>
-              <small style="color:var(--gray-600);">Kunden</small>
-            </div>
-            <div>
-              <strong style="font-size:1.5rem;color:var(--purple);display:block;">4,8/5</strong>
-              <small style="color:var(--gray-600);">Bewertung</small>
-            </div>
-            <div>
-              <strong style="font-size:1.5rem;color:var(--orange);display:block;">DSGVO</strong>
-              <small style="color:var(--gray-600);">Zertifiziert</small>
-            </div>
+  <!-- Contact Form Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h2 class="section-title">Kontaktieren Sie uns</h2>
+          <p class="section-subtitle" style="margin: 0 0 40px 0; max-width: 100%;">Egal ob Sie Fragen zu unseren Leistungen haben oder ein konkretes Projekt besprechen möchten – wir sind für Sie da.</p>
+          
+          <div style="margin-bottom: 30px;">
+            <h4 style="font-size: 18px; margin-bottom: 10px;">E-Mail</h4>
+            <a href="mailto:hello@hey-contact-heroes.de" style="color: var(--color-teal); font-weight: 600; font-size: 18px;">hello@hey-contact-heroes.de</a>
           </div>
+
+          <div style="margin-bottom: 30px;">
+            <h4 style="font-size: 18px; margin-bottom: 10px;">Standort</h4>
+            <p style="color: var(--color-text-light); font-size: 16px;">Hamburg, Deutschland<br>(Operativ weltweit 100% remote)</p>
+          </div>
+
+          <div class="image-block" style="margin-top: 40px;">
+            <img src="https://i.ibb.co/0RhqSFLL/i-Stock-1425296134.jpg" alt="Contact Us">
+          </div>
+        </div>
+
+        <div class="card" style="box-shadow: 0 20px 50px rgba(0,0,0,0.1);">
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label style="display: block; margin-bottom: 8px; font-weight: 600;">Name *</label>
+              <input type="text" class="form-control" placeholder="Ihr Name" required>
+            </div>
+            <div class="form-group">
+              <label style="display: block; margin-bottom: 8px; font-weight: 600;">Unternehmen</label>
+              <input type="text" class="form-control" placeholder="Ihr Unternehmen">
+            </div>
+            <div class="form-group">
+              <label style="display: block; margin-bottom: 8px; font-weight: 600;">E-Mail *</label>
+              <input type="email" class="form-control" placeholder="Ihre E-Mail-Adresse" required>
+            </div>
+            <div class="form-group">
+              <label style="display: block; margin-bottom: 8px; font-weight: 600;">Telefon</label>
+              <input type="tel" class="form-control" placeholder="Ihre Telefonnummer">
+            </div>
+            <div class="form-group">
+              <label style="display: block; margin-bottom: 8px; font-weight: 600;">Ihre Nachricht *</label>
+              <textarea class="form-control" placeholder="Wie können wir Ihnen helfen?" required></textarea>
+            </div>
+            <div class="form-group">
+              <label style="display: flex; gap: 10px; align-items: start; font-size: 14px; color: var(--color-text-light);">
+                <input type="checkbox" required style="margin-top: 4px;">
+                Ich stimme zu, dass meine Daten zur Kontaktaufnahme gespeichert und verarbeitet werden. Weitere Informationen finden Sie in der Datenschutzerklärung.
+              </label>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; background: var(--color-purple); color: white; border: none; cursor: pointer; padding: 18px;">Nachricht senden &rarr;</button>
+          </form>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="logo" style="margin-bottom:8px;"><div class="logo-icon">Hey</div><div class="logo-text" style="color:white;">contact<span>heroes</span></div></a><p>Remote Call Center Services aus Hamburg.</p></div><div><h4>Leistungen</h4><ul class="footer-links"><li><a href="leistungen.html">Inbound</a></li><li><a href="leistungen.html">Outbound</a></li><li><a href="leistungen.html">Back Office</a></li><li><a href="technologie-ki.html">KI-Lösungen</a></li></ul></div><div><h4>Unternehmen</h4><ul class="footer-links"><li><a href="ueber-uns.html">Über uns</a></li><li><a href="karriere.html">Karriere</a></li><li><a href="referenzen.html">Referenzen</a></li><li><a href="insights.html">Insights</a></li></ul></div><div><h4>Kontakt</h4><ul class="footer-links"><li><a href="kontakt.html">Kontaktformular</a></li><li><a href="mailto:info@hey-contact-heroes.de">info@hey-contact-heroes.de</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 Hey Contact Heroes GmbH</p><p><a href="#" style="color:var(--gray-400);text-decoration:none;">Datenschutz</a> · <a href="#" style="color:var(--gray-400);text-decoration:none;">Impressum</a></p></div></div></footer>
-<script src="js/main.js"></script>
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="https://i.ibb.co/HDvt1tDh/HCH-FINAL-Logo-WEB-2-3.png" alt="Logo" class="footer-logo">
+          <p class="footer-desc">Ihr Premium B2B-Partner für erstklassigen Remote Customer Service, Lead Generation und innovative KI-Lösungen.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Expertise</h4>
+          <div class="footer-links">
+            <a href="leistungen.html">Inbound Service</a>
+            <a href="leistungen.html">Outbound & Sales</a>
+            <a href="branchenloesungen.html">Branchenlösungen</a>
+            <a href="technologie-ki.html">Technologie & KI</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Unternehmen</h4>
+          <div class="footer-links">
+            <a href="ueber-uns.html">Über uns</a>
+            <a href="warum-hch.html">Warum HCH</a>
+            <a href="karriere.html">Karriere</a>
+            <a href="insights.html">Insights & Blog</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Kontakt</h4>
+          <div class="footer-links">
+            <a href="kontakt.html">Jetzt anfragen</a>
+            <a href="mailto:hello@hey-contact-heroes.de">hello@hey-contact-heroes.de</a>
+            <span>Hamburg, Deutschland</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Hey Contact Heroes. Alle Rechte vorbehalten.</div>
+        <div class="footer-legal">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+          <a href="#">AGB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
